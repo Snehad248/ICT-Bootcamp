@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rps</title>
+</head>
+<body>
+    <h1>Rock Paper Scissor</h1>
+    <button onclick="
+    user = 'rock';
+    computer = options{math.floor(math.ramdom()*3)};
+    if (user==computer){
+        result='draw';
+    } 
+    else if (computer =='paper'){
+        result ='you Loose';
+    } 
+    else if(computer =='scissor'){
+        result ='you win';
+    } 
+    document.getElementById('user').innerHTML='YOU: '+user;
+    document.getElementById('computer').innerHTML='computer:'
+    +computer;
+    document,getElementById(result).innerHTML='result' +
+    result;
+    ">Rock</button>
+    <button onclick="
+    user ='paper';
+    computer =option[Math.floor(Math.random()*3)];
+    if (user==computer){
+        result = 'Draw';
+    }
+    else if (computer='rock'){
+        result ='you win';
+    }
+    else{
+        result ='you Loose.';
+    }
+    document.getElementById('user').innerHTML ='you: ' +user;
+    document.getElementById('computer').innerHTML = 'computer:'
+    +computer;
+    document.getElementById('result').innerHTML ='result:' +
+    result;
+    ">paper</button>
+    <button>Scissor</button>  
+    

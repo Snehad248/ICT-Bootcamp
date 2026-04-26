@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPS</title>
+</head>
+<body>
+    <h1>Rock paper scissor using function</h1>
+
+    <button onclick="playgame('rock')">Rock</button>
+    <button onclick="playgame('paper')">Paper</button>
+    <button onclick="playgame('scissor')">Scissor</button>
+
+    <h3 id="user"></h3>
+    <h3 id="computer"></h3>
+    <h2 id="result"></h2>
+
+    <script>
+        function playgame(choice){
+            var user =choice;
+            var result;
+            var options =['rock','paper','scissor'];
+            var computer =options[Math.floor(Math.random()*3)];
+
+            if (user == computer){
+                result = "Draw";
+            } 
+            else if (
+                (user=='rock'&& computer == 'scissor')||
+                (user=='paper'&& compputer == 'rock')||
+                (user== 'scissor'&& computer=='paper')
+            ){
+                result ='you Win.';
+            }
+            else{
+                result ='You Loose';
+            }
+            document.getElementById('user').innerHTML='You:'+ user;
+            document.getElementById('computer').innerHTML= 'computer:'+computer;
+            document.getElementById('result').innerHTML = 'Result: ' +result
+            }
+           </script>
+           </body>
+           </html>
